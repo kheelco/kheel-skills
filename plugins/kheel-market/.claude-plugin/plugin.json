@@ -1,0 +1,20 @@
+{
+  "name": "kheel-market",
+  "version": "0.1.0",
+  "description": "Agent skills for market research: mapping competitors and what they are compared on, profiling them, and watching their moves; segments, target customers and personas to follow.",
+  "author": {
+    "name": "Kheel"
+  },
+  "keywords": [
+    "market-research",
+    "competitor-analysis",
+    "competitive-landscape",
+    "positioning",
+    "segmentation",
+    "personas",
+    "jobs-to-be-done"
+  ],
+  "homepage": "https://github.com/kheelco/kheel-skills",
+  "repository": "https://github.com/kheelco/kheel-skills",
+  "license": "PolyForm-Shield-1.0.0"
+}

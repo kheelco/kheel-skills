@@ -11,6 +11,11 @@
       "description": "Agent skills for requirements analysis: glossary (ontology), activity mapping, domain modelling, use cases, stories, business rules and constraints."
     },
     {
+      "name": "kheel-market",
+      "source": "./plugins/kheel-market",
+      "description": "Agent skills for market research: competitive landscapes (the set, comparison dimensions, placements, reads and openings), competitor profiles and watching competitors' moves; with or without Kheel."
+    },
+    {
       "name": "kheel-mockup",
       "source": {
         "source": "git-subdir",
