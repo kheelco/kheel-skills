@@ -19,7 +19,8 @@ read, not only at the end.
   but the most useful finding for what to fix or to stop claiming.
 
 In Kheel, the comparison gives open dimensions, a target customer's niches and standing against ours directly
-(`kheel_landscape_get` with `includeMatrix`, narrowed by segment, target customer, kind, posture or threat level). In
+(`kheel_landscape_get` with `includeMatrix`, narrowed by segment, target customer, `competitorIds`, kind, posture or
+threat level). Always narrow it: the whole matrix of a real landscape can be larger than one tool result. In
 files, read them off the comparison table.
 
 ## White space or graveyard

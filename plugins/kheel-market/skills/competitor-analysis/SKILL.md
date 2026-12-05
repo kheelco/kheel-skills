@@ -73,9 +73,11 @@ come back to any of them as the landscape develops. A first pass can be a rough 
 1. **Name the task.** A question about one rival; starting a landscape from a rough product idea; adding or revising a
    rival; deriving or refining dimensions; placing competitors; reading them; finding openings; reviewing; rendering
    or syncing. A question about one rival wants an answer in the chat, not a pass over the method.
-2. **Find the landscape.** Locate it ([storage](references/storage.md)). In Kheel, read it whole first
-   (`kheel_landscape_get`): its competitors, dimensions, segments, target customers, personas and what needs
-   attention. In files, read the landscape file and the competitor files, and any glossary, job topology or job maps
+2. **Find the landscape.** Locate it ([storage](references/storage.md)). In Kheel, read it first with
+   `kheel_landscape_get` *without* `includeMatrix`: its competitors, dimensions, segments, target customers, personas
+   and what needs attention. The comparison on a real landscape can be too large for one tool result, so get it only
+   when an activity needs it, narrowed by segment, target customer or `competitorIds`; use `kheel_competitors_list`
+   for the register. In files, read the landscape file and the competitor files, and any glossary, job topology or job maps
    beside them. If there is none, start one where the storage reference says.
 3. **Frame, as far as is known.** The decision the analysis serves; ours (the offering, or the idea of one); the job
    and its executor, from a job topology if there is one; the target customers or segments in view. Record what is

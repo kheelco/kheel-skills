@@ -246,8 +246,10 @@ questions.
 
 ## In Kheel
 
-Each part of the landscape is a Kheel record of the space; read the landscape whole first (`kheel_landscape_get`),
-and take every id from that read.
+Each part of the landscape is a Kheel record of the space; read the landscape first (`kheel_landscape_get` without
+`includeMatrix`), and take every id from that read. Get the comparison (`includeMatrix`) only when an activity needs
+it, narrowed by segment, target customer or `competitorIds`: on a real landscape the whole matrix can be larger than
+one tool result.
 
 | In files | In Kheel | Tools |
 |---|---|---|
@@ -266,7 +268,7 @@ and take every id from that read.
 | Segment | Segment | `kheel_segment_save` |
 | Target customer: personas and their roles, priorities | Target customer (`personas` with decides, evaluates, champions, uses, resists; `priorities` with importance, personas and note) | `kheel_target_customer_save` |
 | Persona | Persona (`description`, `goals`, `wants`, `concerns`, `basedOn`, `confirmed`) | `kheel_persona_save` |
-| Comparison, openings | Derived: placements, open dimensions, niches and standing | `kheel_landscape_get` with `includeMatrix`; `kheel_landscape_brief` |
+| Comparison, openings | Derived: placements, open dimensions, niches and standing | `kheel_landscape_get` with `includeMatrix`, narrowed; `kheel_landscape_brief` |
 | Evidence marks | No field: the mark starts the note or text (*Inferred: …*) | |
 | `provisional` | No field: say so in the description | |
 

@@ -12,6 +12,10 @@ description: >-
 
 # Competitor profile
 
+> **Needs `competitor-analysis` installed beside it.** This skill writes into the landscape that skill defines and
+> follows its competitor file shape ([format](../competitor-analysis/references/format.md)) and evidence rules ([research](../competitor-analysis/references/research.md)). Install the kheel-market plugin whole, or, where skills are added one at a time, add
+> `competitor-analysis` too.
+
 A **competitor profile** is the set of facts about the business behind a rival: who it is, where, how big, who owns
 it, how it is funded and how it charges. Facts are context for the judgement `competitor-analysis` makes; they are not
 the judgement. A profile says what is true as at a date, from where, and leaves the rest visibly empty.

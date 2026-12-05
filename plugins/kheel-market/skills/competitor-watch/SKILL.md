@@ -6,16 +6,25 @@ description: >-
   with dates and sources, and saying which reads look stale and which threats to raise. Trigger on "what have our
   competitors done", "competitor news", "competitor review", "monthly competitor review", "any moves since",
   "what changed in the market", "watch the competitors", "log this move", "X just raised", "X changed its pricing",
-  "which competitors are behind", or a scheduled competitor check. For who competes and what we make of them use
+  "which competitors are behind", or a scheduled competitor check. This skill finds and logs moves; following a record in Kheel, to be told when it
+  changes, is Kheel's own watching (kheel_watch), not this skill. For who competes and what we make of them use
   competitor-analysis; for a rival's business facts use competitor-profile.
 ---
 
 # Competitor watch
 
+> **Needs `competitor-analysis` installed beside it.** This skill writes into the landscape that skill defines and
+> follows its competitor file shape ([format](../competitor-analysis/references/format.md)), evidence rules ([research](../competitor-analysis/references/research.md)) and keeping rules ([reads](../competitor-analysis/references/reads.md)). Install the kheel-market plugin whole, or, where skills are added one at a time, add
+> `competitor-analysis` too.
+
 A **watch** finds what each competitor has done since it was last looked at, or in a period the person names, logs
 each move with its date and source, and says what the moves unsettle: which reads look stale, which placements may
 have changed, which threats to raise. It keeps the landscape current between the judgements `competitor-analysis`
 makes; it does not make them.
+
+This is not Kheel's own watching (`kheel_watch`, `kheel_watches_list`), which follows a record for one member so
+they hear when it changes. When someone asks to "watch" a competitor and means that, use `kheel_watch`; when they
+mean finding what it has done, use this skill.
 
 A watch suits a schedule (monthly or quarterly), a prompt before a planning meeting, or a single move someone has
 heard about.

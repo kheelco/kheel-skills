@@ -63,6 +63,9 @@ into every skill that has one:
 for f in plugins/*/skills/*/references/storage.md; do cp shared/storage.md "$f"; done
 ```
 
+A check on every pull request (`.github/workflows/copies.yml`) fails if any copy of `LICENSE.md` or `storage.md`
+differs from its source.
+
 A plugin kept in another repository is listed by a `git-subdir` source: the repository's URL and the plugin's
 folder within it (as `kheel-mockup` is). Its own repository holds its code, licence and releases.
 
