@@ -1,0 +1,23 @@
+name: Copies
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  identical:
+    name: Shared files match their copies
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compare each copy with its source
+        run: |
+          status=0
+          for f in plugins/*/skills/*/LICENSE.md; do
+            cmp -s LICENSE.md "$f" || { echo "::error file=$f::differs from LICENSE.md"; status=1; }
+          done
+          for f in plugins/*/skills/*/references/storage.md; do
+            cmp -s shared/storage.md "$f" || { echo "::error file=$f::differs from shared/storage.md"; status=1; }
+          done
+          exit $status
